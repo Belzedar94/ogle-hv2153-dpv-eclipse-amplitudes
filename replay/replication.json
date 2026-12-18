@@ -1,0 +1,84 @@
+{
+  "3": {
+    "cross": {
+      "avg": -0.05128992112368292,
+      "n": 21,
+      "negative": 17,
+      "sem": 0.028619281513930842
+    },
+    "primary_minus_fraction": {
+      "avg": -0.1260565744523095,
+      "n": 21,
+      "negative": 16,
+      "sem": 0.056859022937020734
+    },
+    "primary_minus_secondary": {
+      "avg": 0.03554011472482308,
+      "n": 21,
+      "negative": 9,
+      "sem": 0.09109222114502769
+    },
+    "secondary_minus_fraction": {
+      "avg": -0.27601622581399166,
+      "n": 21,
+      "negative": 18,
+      "sem": 0.05809501268945634
+    },
+    "sum_minus_fraction": {
+      "avg": -0.4020728002663012,
+      "n": 21,
+      "negative": 20,
+      "sem": 0.06816045508344985
+    }
+  },
+  "4": {
+    "cross": {
+      "avg": -0.03966412117017595,
+      "n": 26,
+      "negative": 20,
+      "sem": 0.02425896195221558
+    },
+    "primary_minus_fraction": {
+      "avg": -0.0667520324928152,
+      "n": 26,
+      "negative": 20,
+      "sem": 0.04618865998535461
+    },
+    "primary_minus_secondary": {
+      "avg": 0.01966613806848137,
+      "n": 26,
+      "negative": 11,
+      "sem": 0.08045621832005256
+    },
+    "secondary_minus_fraction": {
+      "avg": -0.1932139961952866,
+      "n": 26,
+      "negative": 23,
+      "sem": 0.05349056147885533
+    },
+    "sum_minus_fraction": {
+      "avg": -0.25996602868810176,
+      "n": 26,
+      "negative": 23,
+      "sem": 0.06166044767342851
+    }
+  },
+  "cross": {
+    "agree": 19,
+    "negative3": 17,
+    "negative4": 15,
+    "spearman": 0.8155844155844156
+  },
+  "norm": {
+    "agree": 21,
+    "negative3": 0,
+    "negative4": 0,
+    "spearman": 0.8064935064935065
+  },
+  "total": {
+    "agree": 21,
+    "negative3": 0,
+    "negative4": 0,
+    "spearman": 0.8506493506493505
+  }
+}

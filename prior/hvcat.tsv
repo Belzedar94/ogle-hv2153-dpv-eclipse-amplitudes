@@ -1,0 +1,577 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-18T04:25:04 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-18T04:25:04	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F562%2FA125%2CJ%2FMNRAS%2F353%2F601%2CJ%2FMNRAS%2F386%2F826%2CJ%2FAJ%2F140%2F416%2CJ%2FApJS%2F255%2F1%2CJ%2FA%2BA%2F690%2FA148%2CII%2F246%2Fout%2CII%2F328%2Fallwise&-c=17.8806500+-72.4195259&-c.rs=2.5&-out.max=25&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=7	
+#  7 catalogues with potential matches were examined.
+#
+#INFO	-c=017.880650-72.419526,rs=2.5	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_35620125
+#Name: J/A+A/562/A125
+#Title: OGLE-III SMC massive stars VI light curves (Kourniotis+, 2014)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/562/a125	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/562/a125	    IVOID of underlying data collection
+#INFO	creator=Kourniotis M.	    First author or institution
+#INFO	cites=bibcode:2014A&A...562A.125K	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/562/A125	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.35620125	    Dataset identifier that can be used for citation
+#INFO	publication_date=2014-07-21	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_562_A125_table1:
+#Name: J/A+A/562/A125/table1
+#Title: Newly discovered eclipsing binaries in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a16)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	Skew	(F6.3)	Value of Skewness	[ucd=stat.fit.param]
+#Column	Kurt	(F6.3)	Value of Kurtosis	[ucd=stat.fit.param]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	? Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Ref	(A3)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Note	(a16)	Notes (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a40)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+_r	Seq	SpType	RAJ2000	DEJ2000	Skew	Kurt	OGLEIII	lc	Imag	Vmag	Ref	Per	Note	mag	Name(s)
+arcsec	 	 	deg	deg	 	 	 	 	mag	mag	 	d	 	 	
+----	---	----------------	----------	---------	------	------	--------------	--	-----	-----	---	----------	----------------	---	----------------------------------------
+0.48	 64	B1-5III         	017.880917	-72.41942	 0.942	-0.080	SMC118.8.9775 	lc	15.50	15.43	   	  5.602226	DPV(+148.80952d)	mag	2dFS2780
+
+#Table	J_A_A_562_A125_table2:
+#Name: J/A+A/562/A125/table2
+#Title: Known eclipsing binaries in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a16)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	Skew	(F6.3)	Value of Skewness	[ucd=stat.fit.param]
+#Column	Kurt	(F6.3)	Value of Kurtosis	[ucd=stat.fit.param]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	? Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Ref	(A3)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Note	(a16)	Notes (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(A40)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table3:
+#Name: J/A+A/562/A125/table3
+#Title: Candidate rotating variables in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a12)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a29)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a43)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table4:
+#Name: J/A+A/562/A125/table4
+#Title: Known Cepheids in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a16)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	Skew	(F6.3)	Value of Skewness	[ucd=stat.fit.param]
+#Column	Kurt	(F6.3)	Value of Kurtosis	[ucd=stat.fit.param]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	? Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Ref	(A3)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Note	(a16)	Notes (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a40)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table5:
+#Name: J/A+A/562/A125/table5
+#Title: Short periodic SMC stars
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a12)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a29)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a43)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table6:
+#Name: J/A+A/562/A125/table6
+#Title: Short periodic SMC stars with extra variability
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a12)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a29)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a43)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table7:
+#Name: J/A+A/562/A125/table7
+#Title: Long periodic SMC stars
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a12)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a29)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a43)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table8:
+#Name: J/A+A/562/A125/table8
+#Title: Long periodic SMC stars with extra variability
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a12)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	Per	(F10.6)	Period	[ucd=time.period]
+#Column	Ref	(A8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a29)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a43)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+#Table	J_A_A_562_A125_table9:
+#Name: J/A+A/562/A125/table9
+#Title: Irregular variables in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Seq	(I3)	Record number within the original table	[ucd=meta.id]
+#Column	SpType	(a19)	MK Spectral Type	[ucd=src.spType]
+#Column	RAJ2000	(F10.6)	Right ascension, equinox J2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination, equinox J2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	OGLEIII	(A14)	OGLE-III field & database number	[ucd=meta.id;meta.main]
+#Column	lc	(A2)	Show the VI light curves	[ucd=meta.ref.url]
+#Column	Imag	(F5.2)	Mean magnitude (apparent) in I filter	[ucd=phot.mag;em.opt.I]
+#Column	Vmag	(F5.2)	? Mean magnitude (apparent) in V filter	[ucd=phot.mag;em.opt.V]
+#Column	s_Imag	(F6.3)	Standard Deviation {sigma}_I_	[ucd=phot.mag]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	Note	(a15)	Note (G1)	[ucd=meta.note]
+#Column	mag	(A3)	OGLE-III observations	[ucd=meta.ref.url]
+#Column	Name(s)	(a52)	Other star name(s), semi-colon (;) separated	[ucd=meta.id]
+
+#RESOURCE=yCat_73530601
+#Name: J/MNRAS/353/601
+#Title: 2dF survey of the Small Magellanic Cloud (Evans+, 2004)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/353/601	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/353/601	    IVOID of underlying data collection
+#INFO	creator=Evans C.J.	    First author or institution
+#INFO	cites=bibcode:2004MNRAS.353..601E	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2004	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/353/601	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.73530601	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_353_601_smc2df:
+#Name: J/MNRAS/353/601/smc2df
+#Title: SMC 2dF survey: basic data and correspondances with other surveys
+#Column	_r	(F4.2)	Distance from center (01 11 31.36-72 25 10.3)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(I4)	2dFS serial number (1)	[ucd=meta.id;meta.main]
+#Column	n_Name	(A1)	[*] indicates a note in "notes.dat" file	[ucd=meta.note]
+#Column	RAJ2000	(A11)	Right Ascension J2000	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Declination J2000	[ucd=pos.eq.dec;meta.main]
+#Column	Bmag	(F5.2)	Adopted B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	r_Bmag	(A1)	Source of adopted B magnitude (2)	[ucd=meta.ref;pos.frame]
+#Column	SpType	(a20)	Adopted spectral subtype and luminosity class	[ucd=src.spType]
+#Column	Balmer	(a18)	Balmer-line summary (3)	[ucd=meta.note]
+#Column	BmagA	(F5.2)	APM B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	RmagA	(F5.2)	APM R magnitude	[ucd=phot.mag;em.opt.R]
+#Column	[M2002]	(I5)	? Massey (2002, Cat. II/236) catalogue number, [M2002] SMC NNNNNN in Simbad (4)	[ucd=meta.id.cross]
+#Column	UmagM	(F5.2)	? Massey U magnitude	[ucd=phot.mag;em.opt.U]
+#Column	BmagM	(F5.2)	? Massey B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	VmagM	(F5.2)	? Massey V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	RmagM	(F5.2)	? Massey R magnitude	[ucd=phot.mag;em.opt.R]
+#Column	OGLE	(F9.6)	? OGLE (Udalski et al. 1998, J/AcA/48/147) identification (4) (5)	[ucd=meta.id]
+#Column	BmagO	(F5.2)	? OGLE B	[ucd=phot.mag;em.opt.B]
+#Column	VmagO	(F5.2)	? OGLE V	[ucd=phot.mag;em.opt.V]
+#Column	ImagO	(F5.2)	? OGLE I	[ucd=phot.mag;em.opt.I]
+#Column	[ZHT2002]	(a17)	Zaritsky et al. (2002, Cat. J/AJ/123/855) identification (? (4)	[ucd=meta.id.cross]
+#Column	BmagZ	(F5.2)	? Zaritsky B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	VmagZ	(F5.2)	? Zaritsky V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	Flag	(I2)	Flag (from Zaritsky et al.) (6)	[ucd=meta.code.error]
+#Column	[PHC98]	(I5)	? UIT identification (Parker et al. 1998, Cat. J/AJ/116/180) (4)	[ucd=meta.id.cross]
+#Column	Sk	(I3)	? Sanduleak (1968AJ.....73..246S) number (4)	[ucd=meta.id.cross]
+#Column	AzV	(I3)	? Azzopardi & Vigneau (1975, Cat. V/13) number (4)	[ucd=meta.id.cross]
+#Column	[MA93]	(I4)	? Meyssonnier & Azzopardi (1993, Cat. J/A+AS/102/451) number (4)	[ucd=meta.id.cross]
+#Column	Notes	(a41)	Cluster memberships and other matches (7)	[ucd=meta.note]
+_r	recno	Name	n_Name	RAJ2000	DEJ2000	Bmag	r_Bmag	SpType	Balmer	BmagA	RmagA	[M2002]	UmagM	BmagM	VmagM	RmagM	OGLE	BmagO	VmagO	ImagO	[ZHT2002]	BmagZ	VmagZ	Flag	[PHC98]	Sk	AzV	[MA93]	Notes
+arcsec	 	 	 	"h:m:s"	"d:m:s"	mag	 	 	 	mag	mag	 	mag	mag	mag	mag	 	mag	mag	mag	 	mag	mag	 	 	 	 	 	
+----	--------	----	-	-----------	-----------	-----	-	--------------------	------------------	-----	-----	-----	-----	-----	-----	-----	---------	-----	-----	-----	-----------------	-----	-----	--	-----	---	---	----	-----------------------------------------
+0.49	    2780	2780	 	01 11 31.42	-72 25 09.9	15.59	Z	B1-5 (III)          	B[ga ]    R[an]   	15.15	15.40	72305	14.45	15.21	15.37	15.29	         	     	     	     	1.192045-72.41943	15.59	15.32	20	     	   	   	    	
+
+
+#RESOURCE=yCat_73860826
+#Name: J/MNRAS/386/826
+#Title: Radial velocities of SMC massive stars (Evans+, 2008)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/386/826	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/386/826	    IVOID of underlying data collection
+#INFO	creator=Evans C.J.	    First author or institution
+#INFO	cites=bibcode:2008MNRAS.386..826E	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/386/826	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.73860826	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-07-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_386_826_rv:
+#Name: J/MNRAS/386/826/rv
+#Title: Stellar radial velocities from the SMC 2dF survey
+#Column	_r	(F4.2)	Distance from center (01 11 31.36-72 25 10.3)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(I4)	2dFS serial number (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(A11)	Right Ascension J2000	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Declination J2000	[ucd=pos.eq.dec;meta.main]
+#Column	Bmag	(F5.2)	Adopted B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	r_Bmag	(A1)	Source of adopted B magnitude (2)	[ucd=meta.ref;pos.frame]
+#Column	SpType	(a20)	Adopted MK spectral subtype and luminosity class	[ucd=src.spType]
+#Column	RV	(I3)	Stellar radial velocity	[ucd=spect.dopplerVeloc;pos.heliocentric]
+#Column	e_RV	(I2)	Standard error on the mean of RV	[ucd=stat.error]
+#Column	Nb	(I1)	Number of Balmer lines measured for each star	[ucd=meta.number]
+_r	recno	Name	RAJ2000	DEJ2000	Bmag	r_Bmag	SpType	RV	e_RV	Nb
+arcsec	 	 	"h:m:s"	"d:m:s"	mag	 	 	km/s	km/s	
+----	--------	----	-----------	-----------	-----	-	--------------------	---	--	-
+0.49	    1527	2780	01 11 31.42	-72 25 09.9	15.59	Z	B1-5 (III)          	163	10	4
+
+
+#RESOURCE=yCat_51400416
+#Name: J/AJ/140/416
+#Title: IR photometry of massive stars in the SMC (Bonanos+, 2010)
+#INFO	ivoid=ivo://cds.vizier/j/aj/140/416	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/140/416	    IVOID of underlying data collection
+#INFO	creator=Bonanos A.Z.	    First author or institution
+#INFO	cites=bibcode:2010AJ....140..416B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/140/416	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51400416	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-10-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_140_416_table1:
+#Name: J/AJ/140/416/table1
+#Title: Catalog of spectral types for 5324 SMC massive stars
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	P	(A1)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	sed	(A3)	SED built from the observed fluxes	[ucd=meta.ref.url]
+#Column	Name	(a17)	Star designation (G1)	[ucd=meta.id;meta.main]
+#Column	ANames	(a43)	Alternative star designations (G1)	[ucd=meta.id]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	CC	(a25)	MK spectral classification and comments	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+_r	recno	P	sed	Name	ANames	RAJ2000	DEJ2000	Ref	CC	SimbadName
+arcsec	 	 	 	 	 	deg	deg	 	 	
+----	--------	-	---	-----------------	-------------------------------------------	----------	---------	--------	-------------------------	---------------------
+0.48	    4019	P	sed	2dFS2780         	                                           	017.880917	-72.41942	E04     	B1-5III                  	2dFS 2780
+
+#Table	J_AJ_140_416_table3:
+#Name: J/AJ/140/416/table3
+#Title: 0.3-24 micron photometry of 3654 massive stars in the SMC
+#Column	_r	(F4.2)	Distance from center (017.880650-72.41953)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a17)	Star designation (G1)	[ucd=meta.id;meta.main]
+#Column	ANames	(a43)	Alternative star designations (G1)	[ucd=meta.id]
+#Column	IRAC	(A20)	IRAC designation	[ucd=meta.id]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Umag	(F6.3)	? U band magnitude	[ucd=phot.mag;em.opt.U]
+#Column	e_Umag	(F6.3)	? The 1{sigma} uncertainty in Umag	[ucd=stat.error;phot.mag;em.opt.U]
+#Column	Bmag	(F6.3)	? B band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F6.3)	? The 1{sigma} uncertainty in Bmag	[ucd=stat.error;phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)	? V band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_Vmag	(F6.3)	? The 1{sigma} uncertainty in Vmag	[ucd=stat.error;phot.mag;em.opt.V]
+#Column	Imag	(F6.3)	? I band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag	(F6.3)	? The 1{sigma} uncertainty in Imag	[ucd=stat.error;phot.mag;em.opt.I]
+#Column	VOmag	(F6.3)	? OGLE V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	IOmag	(F6.3)	? OGLE I-band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	Jmag	(F6.3)	? 2MASS J-band magnitude	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	? The 1{sigma} uncertainty in Jmag	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	? 2MASS H-band magnitude	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	? The 1{sigma} uncertainty in Hmag	[ucd=stat.error;phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	? 2MASS Ks-band magnitude	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	? The 1{sigma} uncertainty in Kmag	[ucd=stat.error;phot.mag;em.IR.K]
+#Column	JImag	(F5.2)	? IRSF J-band magnitude (Cat. II/288)	[ucd=phot.mag;em.IR.J]
+#Column	e_JImag	(F5.2)	? The 1{sigma} uncertainty in JIRSF	[ucd=stat.error;phot.mag]
+#Column	HImag	(F5.2)	? IRSF H-band magnitude (Cat. II/288)	[ucd=phot.mag;em.IR.H]
+#Column	e_HImag	(F5.2)	? The 1{sigma} uncertainty in HIRSF	[ucd=stat.error;phot.mag;em.line.HI]
+#Column	KImag	(F5.2)	? IRSF Ks-band magnitude (Cat. II/288)	[ucd=phot.mag;em.IR.K]
+#Column	e_KImag	(F5.2)	? The 1{sigma} uncertainty in KIRSF	[ucd=stat.error;phot.mag]
+#Column	[3.6]	(F6.3)	? Spitzer/IRAC 3.6 micron band magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_[3.6]	(F6.3)	? The 1{sigma} uncertainty in 3.6mag	[ucd=stat.error]
+#Column	[4.5]	(F6.3)	? Spitzer/IRAC 4.5 micron band magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_[4.5]	(F6.3)	? The 1{sigma} uncertainty in 4.5mag	[ucd=stat.error]
+#Column	[5.8]	(F6.3)	? Spitzer/IRAC 5.8 micron band magnitude	[ucd=phot.flux.density;em.IR.4-8um]
+#Column	e_[5.8]	(F6.3)	? The 1{sigma} uncertainty in 5.8mag	[ucd=stat.error]
+#Column	[8.0]	(F6.3)	? Spitzer/IRAC 8.0 micron band magnitude	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_[8.0]	(F6.3)	? The 1{sigma} uncertainty in 8.0mag	[ucd=stat.error]
+#Column	[24]	(F6.3)	? Spitzer/MIPS 24 micron band magnitude	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_[24]	(F6.3)	? The 1{sigma} uncertainty in 24mag	[ucd=stat.error]
+#Column	Ref	(a8)	Reference, in refs.dat file	[ucd=meta.ref;pos.frame;meta.file]
+#Column	CC	(a34)	MK spectral classification and comments	[ucd=src.spType]
+_r	recno	Name	ANames	IRAC	RAJ2000	DEJ2000	Umag	e_Umag	Bmag	e_Bmag	Vmag	e_Vmag	Imag	e_Imag	VOmag	IOmag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	JImag	e_JImag	HImag	e_HImag	KImag	e_KImag	[3.6]	e_[3.6]	[4.5]	e_[4.5]	[5.8]	e_[5.8]	[8.0]	e_[8.0]	[24]	e_[24]	Ref	CC
+arcsec	 	 	 	 	deg	deg	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	
+----	--------	-----------------	-------------------------------------------	--------------------	----------	---------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	-----	-----	-----	-----	-----	-----	------	------	------	------	------	------	------	------	------	------	--------	----------------------------------
+0.48	    2668	2dFS2780         	                                           	J011131.33-722510.2 	017.880920	-72.41942	14.156	 0.029	15.594	 0.014	15.319	 0.029	15.521	 0.035	15.430	15.504	15.529	 0.032	15.779	 0.082	15.650	 0.114	15.50	 0.02	15.52	 0.02	15.60	 0.04	15.916	 0.060	15.993	 0.110	      	      	      	      	      	      	E04     	B1-5III
+
+
+#RESOURCE=yCat_22550001
+#Name: J/ApJS/255/1
+#Title: Morphology of OGLE LCs of Eclipsing binaries (Bodi+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/255/1	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/255/1	    IVOID of underlying data collection
+#INFO	creator=Bodi A.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..255....1B	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/255/1	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22550001	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-10-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_ApJS_255_1_table1:
+#Name: J/ApJS/255/1/table1
+#Title: OGLE eclipsing binaries in the field of Galactic bulge, Large-, and Small Magellanic Clouds
+#Column	_r	(F4.2)	Distance from center (017.88065-72.41953)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Field	(A3)	Field: LMC, SMC or BLG (Bulge)	[ucd=meta.id;obs.field]
+#Column	Star	(A19)	Star's ID (1)	[ucd=meta.id;meta.main]
+#Column	T0	(F11.5)	[1006.16/10866.52] Time of minimum brightness, Heliocentric Julian Date; HJD-2450000	[ucd=time.epoch]
+#Column	Per	(F12.7)	[0.05/4198] Fine-tuned orbital periods	[ucd=time.period]
+#Column	Class	(F6.3)	[0/1] Morphology classification parameter, c (2)	[ucd=src.morph.param]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+_r	recno	Field	Star	T0	Per	Class	Simbad	_RA	_DE
+arcsec	 	 	 	d	d	 	 	deg	deg
+----	--------	---	-------------------	-----------	------------	------	------	---------	---------
+0.02	  495497	SMC	OGLE-SMC-ECL-5637  	 7002.28180	   5.6022099	 0.702	Simbad	017.88064	-72.41952
+
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	_r	(F5.3)	Distance from center (017.880650-72.419526)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	errMaj	(F5.2)	(err_maj) Semi-major axis of position error ellipse	[ucd=stat.error]
+#Column	errMin	(F5.2)	(err_min) Semi-minor axis of position error ellipse	[ucd=stat.error]
+#Column	errPA	(I3)	[0,180] (err_ang) Position angle of error ellipse major axis (E of N)	[ucd=stat.error]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	Jcmsig	(F6.3)	?(j_cmsig) J default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Jsnr	(F9.1)	?(j_snr) J Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	Hcmsig	(F6.3)	?(h_cmsig) H default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hsnr	(F9.1)	?(h_snr) H Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	Kcmsig	(F6.3)	?(k_cmsig) K default magnitude uncertainty (3)	[ucd=stat.error;phot.mag]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Ksnr	(F9.1)	?(k_snr) K Signal-to-noise ratio	[ucd=stat.snr]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Rflg	(A3)	(rd_flg) Source of JHK default mag (6)	[ucd=meta.ref]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+#Column	Ndet	(a6)	(ndet) Number of aperture measurements (jjhhkk) (9)	[ucd=meta.number]
+#Column	prox	(F5.1)	Distance between source and nearest neighbour	[ucd=pos.angDistance]
+#Column	pxPA	(I3)	? (pxpa) Position angle of vector from source to nearest neighbour (E of N)	[ucd=pos.posAng]
+#Column	pxCntr	(I10)	(pxcntr) Sequence number of nearest neighbour	[ucd=meta.number]
+#Column	Xflg	(I1)	[0,2] (gal_contam) Extended source contamination (10)	[ucd=meta.code]
+#Column	Aflg	(I1)	[0,1] (mp_flg) Association with asteroid or comet (11)	[ucd=meta.code]
+#Column	Cntr	(I10)	(pts_key) Unique source identifier in catalogue	[ucd=meta.id;meta.table]
+#Column	Hemis	(A1)	[ns] (hemis) Hemisphere of observation	[ucd=obs.param;obs]
+#Column	Date	(a10)	(date) Observation date	[ucd=time.epoch;obs]
+#Column	Scan	(I3)	(scan) Scan number (within date)	[ucd=obs.field]
+#Column	GLON	(F7.3)	(glon) Galactic longitude (12)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F7.3)	(glat) Galactic latitude (12)	[ucd=pos.galactic.lat]
+#Column	Xscan	(F6.1)	(x_scan) Distance of source from focal plane centerline	[ucd=pos.cartesian;instr.det]
+#Column	JD	(F12.4)	(jdate) Julian date of source measurement (13)	[ucd=time.epoch]
+#Column	Jpsfchi	(F6.2)	?(j_psfchi) J band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Hpsfchi	(F6.2)	?(h_psfchi) H band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Kpsfchi	(F6.2)	?(k_psfchi) K band reduced chi2 value of fit	[ucd=stat.fit.chi2;stat.value]
+#Column	Jstdap	(F6.3)	?(j_m_stdap) J standard aperture magnitude (18)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jstdap	(F6.3)	?(j_msig_stdap) error on Jstdap	[ucd=stat.error]
+#Column	Hstdap	(F6.3)	?(h_m_stdap) H standard aperture magnitude (18)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hstdap	(F6.3)	?(h_msig_stdap) error on Hstdap	[ucd=stat.error]
+#Column	Kstdap	(F6.3)	?(k_m_stdap) K standard aperture magnitude (18)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kstdap	(F6.3)	?(k_msig_stdap) error on Kstdap	[ucd=stat.error]
+#Column	edgeNS	(I5)	(dist_edge_ns) Distance from the source to the nearest North or South scan edge	[ucd=pos;arith.diff]
+#Column	edgeEW	(I3)	(dist_edge_ew) Distance from the source to the nearest East or West scan edge	[ucd=pos;arith.diff]
+#Column	edge	(A2)	[nsew] (dist_edge_flg) flag indicating to which edges the edgeNS and edgeEW values refer	[ucd=pos.cartesian;instr.det]
+#Column	dup	(I1)	(dup_src) Flag indicating duplicate source (14)	[ucd=meta.code]
+#Column	use	(I1)	(use_src) Use source flag (15)	[ucd=meta.code]
+#Column	opt	(A1)	[0UT] (a) Associated optical source (16)	[ucd=meta.id;meta.dataset]
+#Column	Dopt	(F4.1)	?(dist_opt) Distance to associated optical source	[ucd=pos.angDistance]
+#Column	PAopt	(I3)	[0,360]? (phi_opt) position angle from optical source to the 2MASS source position	[ucd=pos.posAng]
+#Column	Bmag	(F5.2)	?(b_m_opt) Blue magnitude of associated optical source	[ucd=phot.mag;em.opt.B]
+#Column	Rmag	(F5.2)	?(vr_m_opt) Visual or red mag of associated optical source	[ucd=phot.mag;em.opt.R]
+#Column	Nopt	(I1)	(nopt_mchs) Number of optical sources within 5arcsec (17)	[ucd=meta.number]
+#Column	extKey	(I7)	?(ext_key) Record Identifier in XSC	[ucd=meta.id.cross]
+#Column	scanKey	(I5)	(scan_key) Record Identifier in the Scan Information Table	[ucd=meta.id]
+#Column	coaddKey	(I7)	(coadd_key) Record Identifier in the Atlas Image Data Table	[ucd=meta.id;meta.dataset]
+#Column	coadd	(I3)	(coadd) Sequence number of the Atlas Image	[ucd=meta.number]
+#Column	Opt	(A3)	Show the nearby Optical Sources from USNO and GSC Catalogues	[ucd=meta.ref.url]
+_r	RAJ2000	DEJ2000	errMaj	errMin	errPA	2MASS	Jmag	Jcmsig	e_Jmag	Jsnr	Hmag	Hcmsig	e_Hmag	Hsnr	Kmag	Kcmsig	e_Kmag	Ksnr	Qflg	Rflg	Bflg	Cflg	Ndet	prox	pxPA	pxCntr	Xflg	Aflg	Cntr	Hemis	Date	Scan	GLON	GLAT	Xscan	JD	Jpsfchi	Hpsfchi	Kpsfchi	Jstdap	e_Jstdap	Hstdap	e_Hstdap	Kstdap	e_Kstdap	edgeNS	edgeEW	edge	dup	use	opt	Dopt	PAopt	Bmag	Rmag	Nopt	extKey	scanKey	coaddKey	coadd	Opt
+arcsec	deg	deg	arcsec	arcsec	deg	 	mag	mag	mag	 	mag	mag	mag	 	mag	mag	mag	 	 	 	 	 	 	arcsec	deg	 	 	 	 	 	 	 	deg	deg	arcsec	d	 	 	 	mag	mag	mag	mag	mag	mag	arcsec	arcsec	 	 	 	 	arcsec	deg	mag	mag	 	 	 	 	 	
+-----	----------	----------	-----	-----	---	-----------------	------	------	------	---------	------	------	------	---------	------	------	------	---------	---	---	---	---	------	-----	---	----------	-	-	----------	-	----------	---	-------	-------	------	------------	------	------	------	------	------	------	------	------	------	-----	---	--	-	-	-	----	---	-----	-----	-	-------	-----	-------	---	---
+0.035	017.880682	-72.419525	 0.09	 0.09	 45	01113136-7225102 	15.554	 0.051	 0.053	     20.2	15.560	 0.123	 0.124	      8.3	15.556	 0.216	 0.216	      5.1	ABC	222	111	000	460604	 21.0	323	1170151913	0	0	1170151933	s	2000-10-17	 68	300.803	-44.626	-157.6	2451834.7331	  1.24	  1.03	  0.96	15.551	 0.210	15.881	 0.482	15.197	 0.250	 2050	 94	ne	0	1	U	 0.8	173	15.60	14.90	1	       	62849	1445507	 33	Opt
+
+
+#RESOURCE=yCat_2328
+#Name: II/328
+#Title: AllWISE Data Release (Cutri+ 2013)
+#INFO	ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2014yCat.2328....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/328	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_328_allwise:
+#Name: II/328/allwise
+#Title: *the AllWISE data release (among 747,634,026 sources) (updated version, 16-Feb-2021)
+#Column	_r	(F5.3)	Distance from center (017.8806500-72.4195259)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	AllWISE	(a19)	WISE All-Sky Release Catalog name, based on J2000 position, <WISEA JHHMMSS.ss+DDMMSS.s> (designation)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	eeMaj	(F7.4)	Semi-major axis of the error ellipse (1)	[ucd=stat.error]
+#Column	eeMin	(F7.4)	Semi-minor axis of the error ellipse (1)	[ucd=stat.error]
+#Column	eePA	(F5.1)	Position angle of the error ellipse (1)	[ucd=pos.posAng;pos.errorEllipse]
+#Column	Im	(A2)	Image of the 4 bands from the IRSA server (IPAC)	[ucd=meta.ref.url]
+#Column	W1mag	(F6.3)	? W1 magnitude (3.35um)	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	? Mean error on W1 magnitude	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	? W2 magnitude (4.6um)	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	? Mean error on W2 magnitude	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	? W3 magnitude (11.6um)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	? Mean error on W3 magnitude	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	? W4 magnitude (22.1um)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	? Mean error on W4 magnitude	[ucd=stat.error;phot.mag]
+#Column	Jmag	(F6.3)	? 2MASS J magnitude (1.25um)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	? Mean error on J magnitude	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	? 2MASS H magnitude (1.65um)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	? Mean error on H magnitude	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	? 2MASS Ks magnitude (2.17um)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	? Mean error on Ks magnitude	[ucd=stat.error;phot.mag]
+#Column	wx	(F8.3)	x-pixel coordinate on the Atlas Image	[ucd=pos.cartesian.x;instr.det]
+#Column	wy	(F8.3)	y-pixel coordinate on the Atlas Image	[ucd=pos.cartesian.y;instr.det]
+#Column	ID	(I19)	Unique source ID	[ucd=meta.id.part;meta.main]
+#Column	snr1	(F7.1)	? Signal to noise ratio for W1 filter	[ucd=stat.snr]
+#Column	chi2W1	(E9.2)	? Reduced {chi}^2^ of the W1 profile fit	[ucd=stat.fit.chi2]
+#Column	snr2	(F7.1)	? Signal to noise ratio for W2 filter	[ucd=stat.snr]
+#Column	chi2W2	(E9.2)	? Reduced {chi}^2^ of the W2 profile fit	[ucd=stat.fit.chi2]
+#Column	snr3	(F7.1)	? Signal to noise ratio for W3 filter	[ucd=stat.snr]
+#Column	chi2W3	(E9.2)	? Reduced {chi}^2^ of the W3 profile fit	[ucd=stat.fit.chi2]
+#Column	snr4	(F8.1)	? Signal to noise ratio for W4 filter	[ucd=stat.snr]
+#Column	chi2W4	(E9.2)	? Reduced {chi}^2^ of the W4 profile fit	[ucd=stat.fit.chi2]
+#Column	chi2	(E9.2)	All-band combined reduced {chi}^2^	[ucd=stat.fit.chi2]
+#Column	nb	(I1)	[1/4] Number of PSF components used simultaneously in the profile-fitting	[ucd=meta.number]
+#Column	na	(I1)	[0/1] Active deblending flag (1 if a detection was split into multiple sources)	[ucd=meta.number]
+#Column	sat1	(F6.3)	? Saturated pixel fraction in W1 (w1sat)	[ucd=instr.saturation]
+#Column	sat2	(F6.3)	? Saturated pixel fraction in W2 (w2sat)	[ucd=instr.saturation]
+#Column	sat3	(F6.3)	? Saturated pixel fraction in W3 (w3sat)	[ucd=instr.saturation]
+#Column	sat4	(F6.3)	? Saturated pixel fraction in W4 (w4sat)	[ucd=instr.saturation]
+#Column	ccf	(A4)	[0DHOPdhop] Contamination and confusion flag, one per band (cc_flags) (2)	[ucd=meta.code]
+#Column	ex	(I1)	[0-5] Extended source flag (ext_flg) (3)	[ucd=meta.code]
+#Column	var	(A4)	Variability flag, one per band (var_flg) (4)	[ucd=meta.code;src.var]
+#Column	nW1	(I3)	? Frame detection count in W1 (w1nm) (5)	[ucd=meta.number]
+#Column	mW1	(I3)	? Integer frame coverage in W1 (w1m) (6)	[ucd=meta.number]
+#Column	nW2	(I3)	? Frame detection count in W2 (w2nm) (5)	[ucd=meta.number]
+#Column	mW2	(I3)	? Integer frame coverage in W2 (w2m) (6)	[ucd=meta.number]
+#Column	nW3	(I3)	? Frame detection count in W3 (w3nm) (5)	[ucd=meta.number]
+#Column	mW3	(I3)	? Integer frame coverage in W3 (w3m) (6)	[ucd=meta.number]
+#Column	nW4	(I3)	? Frame detection count in W4 (w4nm) (5)	[ucd=meta.number]
+#Column	mW4	(I3)	? Integer frame coverage in W4 (w4m) (6)	[ucd=meta.number]
+#Column	satnum	(I4)	Minimum sample at which saturation occurs in each band	[ucd=instr.saturation]
+#Column	RA_pm	(F11.7)	? Right ascension at epoch MJD=55400.0 (2010.5589) from the profile-fitting measurement model that includes motion.	[ucd=pos.eq.ra]
+#Column	e_RA_pm	(F7.4)	? Error on RA_pm	[ucd=stat.error;pos.eq.ra]
+#Column	DE_pm	(F11.7)	? Declination at epoch MJD=55400.0 (2010.5589) from the profile-fitting measurement model that includes motion.	[ucd=pos.eq.dec]
+#Column	e_DE_pm	(F7.4)	? Error on DE_pm	[ucd=stat.error;pos.eq.dec]
+#Column	cosig_pm	(F8.4)	? co-sigma of the equatorial position uncertainties	[ucd=pos.posAng]
+#Column	pmRA	(I7)	? Apparent motion in RA (9)	[ucd=pos.pm]
+#Column	e_pmRA	(I7)	? Mean error on pmRA (9)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(I7)	? Apparent motion in DE (9)	[ucd=pos.pm]
+#Column	e_pmDE	(I7)	? Mean error on pmDE (9)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	chi2W1_pm	(E9.2)	? Reduced {chi}^2^ of the W1 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W2_pm	(E9.2)	? Reduced {chi}^2^ of the W2 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W3_pm	(E9.2)	? Reduced {chi}^2^ of the W3 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W4_pm	(E9.2)	? Reduced {chi}^2^ of the W4 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2pm	(E9.2)	? Combined reduced {chi}^2^ profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	qpm	(a5)	? Motion estimation quality (pmcode) (7)	[ucd=meta.code.qual]
+#Column	qph	(A4)	[ABCUXZ] Photometric quality flag (8)	[ucd=meta.code.qual;phot]
+#Column	fdet	(I2)	[0/15] Bit-encoded integer indicating bands in which a source has a w?snr>2 detection	[ucd=meta.code]
+#Column	fmoon	(I4)	Scattered moonlight contamination flag	[ucd=meta.code]
+#Column	covW1	(F7.3)	? Mean pixel coverage in W1	[ucd=src.sample;stat.mean]
+#Column	covW2	(F7.3)	? Mean pixel coverage in W2	[ucd=src.sample;stat.mean]
+#Column	covW3	(F7.3)	? Mean pixel coverage in W3	[ucd=src.sample;stat.mean]
+#Column	covW4	(F7.3)	? Mean pixel coverage in W4	[ucd=src.sample;stat.mean]
+#Column	2Mkey	(I10)	? 2MASS PSC association (not identification)	[ucd=meta.id.assoc]
+#Column	d2M	(F6.3)	? Distance separating the positions of the WISE source and associated 2MASS PSC source	[ucd=pos;arith.diff]
+#Column	2M	(A2)	Display the 2MASS data (Cutri et al. 2003, Cat. II/246)	[ucd=meta.ref.url]
+_r	AllWISE	RAJ2000	DEJ2000	eeMaj	eeMin	eePA	Im	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	wx	wy	ID	snr1	chi2W1	snr2	chi2W2	snr3	chi2W3	snr4	chi2W4	chi2	nb	na	sat1	sat2	sat3	sat4	ccf	ex	var	nW1	mW1	nW2	mW2	nW3	mW3	nW4	mW4	satnum	RA_pm	e_RA_pm	DE_pm	e_DE_pm	cosig_pm	pmRA	e_pmRA	pmDE	e_pmDE	chi2W1_pm	chi2W2_pm	chi2W3_pm	chi2W4_pm	chi2pm	qpm	qph	fdet	fmoon	covW1	covW2	covW3	covW4	2Mkey	d2M	2M
+arcsec	 	deg	deg	arcsec	arcsec	deg	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	pix	pix	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	deg	arcsec	deg	arcsec	arcsec	mas/yr	mas/yr	mas/yr	mas/yr	 	 	 	 	 	 	 	 	 	 	 	 	 	 	arcsec	
+-----	-------------------	-----------	-----------	-------	-------	-----	--	------	------	------	------	------	------	------	------	------	------	------	------	------	------	--------	--------	-------------------	-------	---------	-------	---------	-------	---------	--------	---------	---------	-	-	------	------	------	------	----	-	----	---	---	---	---	---	---	---	---	----	-----------	-------	-----------	-------	--------	-------	-------	-------	-------	---------	---------	---------	---------	---------	-----	----	--	----	-------	-------	-------	-------	----------	------	--
+0.103	J011131.37-722510.2	017.8807195	-72.4195066	 0.1058	 0.0995	172.1	Im	15.748	 0.039	15.973	 0.106	12.678	      	 8.940	      	15.554	 0.053	15.560	 0.124	15.556	 0.216	3296.758	2748.492	 194072701351046512	   27.9	 8.88e-01	   10.3	 8.44e-01	    1.1	 9.26e-01	     1.0	 9.00e-01	 8.80e-01	1	0	 0.001	 0.000	 0.000	 0.000	000d	0	0nnn	 58	 58	  2	 58	  0	 27	  1	 28	9000	017.8807347	 0.1258	-72.4195060	 0.1230	 -0.0194	    299	    331	     55	    309	 8.88e-01	 8.43e-01	 9.26e-01	 9.00e-01	 8.80e-01	1N000	AAUU	 3	   0	 60.057	 59.595	 30.073	 30.734	1170151933	 0.078	2M
+

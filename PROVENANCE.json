@@ -1,0 +1,1437 @@
+{
+  "input/OGLE-LMC-ECL-09173_asas.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "f254394326cf86de28e268ffdb1669d3a1001c199f44545dd433bf7bac4f0ef4",
+    "size": 1156183
+  },
+  "input/OGLE-SMC-ECL-02049_asas.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "d1bcadef3ea3faccb88d01a17af9664499caf349b09907bd013c5ea8e91279b6",
+    "size": 1543377
+  },
+  "input/OGLE-SMC-ECL-05637_asas.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "bac5d7fe8da23b06d404d0c929d9edc8dd30f3a9a10afdc3ce44e3ddd4d5ffec",
+    "size": 1538830
+  },
+  "input/ap3_phot.zip": {
+    "accessed": "2026-12-18T04:21:28Z",
+    "content_type": "application/zip",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "csv",
+        "ID": "4688965777314555264,4658269856596420352,4687452269504145024",
+        "RELEASE": "Gaia DR4",
+        "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+        "USE_ZIP_ALWAYS": "true",
+        "VALID_DATA": "false"
+      },
+      "url": "https://gea.esac.esa.int/data-server/data"
+    },
+    "sha256": "7706ef382af45abf4c9f28b794ac51c4b008c9fc8dcbc93461e561585126d809",
+    "size": 23383
+  },
+  "input/ap_alias.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "45898b0901f73a98d04c0536b7620d828ac00377fa634dddb1d429ee40d075bd",
+    "size": 2206
+  },
+  "input/ap_gaia.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "3b41eb95cc0f0559d47cd3a8b763cf5e1109619e5159e9102f036e2ba61c1d74",
+    "size": 6853
+  },
+  "input/ap_magellanic.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "5751e52678851e9173f86b075ef1b63995cbcaf427f2ed8c623e8dd759110271",
+    "size": 5193
+  },
+  "input/curated.csv": {
+    "pdf_sha256": "0b02b27b44740483515105bbd393da53e41464fdb205e80511577f19bc2318f3",
+    "source": "Mennickent arXiv 2611.08112 table A1 + OCVS, notes in README.md"
+  },
+  "input/hv1.zip": {
+    "accessed": "2026-12-18T04:21:37Z",
+    "content_type": "application/zip",
+    "last_modified": "Fri, 18 Dec 2026 04:21:37 GMT",
+    "request": {
+      "get": {
+        "dec": -72.41952593292592,
+        "ra": 17.88065000211078,
+        "sector": 1,
+        "units": "px",
+        "x": 11,
+        "y": 11
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "52aeec1afb820494709872949a06741a78b1fb5780242850610fa6c6d475e97d",
+    "size": 3228740
+  },
+  "input/hv2.zip": {
+    "accessed": "2026-12-18T04:21:40Z",
+    "content_type": "application/zip",
+    "last_modified": "Fri, 18 Dec 2026 04:21:40 GMT",
+    "request": {
+      "get": {
+        "dec": -72.41952593292592,
+        "ra": 17.88065000211078,
+        "sector": 2,
+        "units": "px",
+        "x": 11,
+        "y": 11
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
+    },
+    "sha256": "78e50b7ba878824edcaafad59c9c3f09f57412aaca24c07673f00ccdb1ad4723",
+    "size": 3136580
+  },
+  "input/iii/OGLE-LMC-ECL-00778.dat": {
+    "accessed": "2026-12-18T04:20:27Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 15:17:32 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-00778.dat"
+    },
+    "sha256": "b43fa3eafee4441c6604f4f783deb1ebab55ec0104ccd88184f41e2ebb039864",
+    "size": 10872
+  },
+  "input/iii/OGLE-LMC-ECL-05935.dat": {
+    "accessed": "2026-12-18T04:20:27Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 16:32:37 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-05935.dat"
+    },
+    "sha256": "8a1be6ba3e0a12f7148510b0f01e59442100b4b5976b722cf176dd58dc515a27",
+    "size": 11208
+  },
+  "input/iii/OGLE-LMC-ECL-06957.dat": {
+    "accessed": "2026-12-18T04:20:28Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 16:47:48 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-06957.dat"
+    },
+    "sha256": "f8fea1535d770e5cdc2f4bf5b26dffc2e51879ed34f34dc0ca127f7a2144b7d3",
+    "size": 11160
+  },
+  "input/iii/OGLE-LMC-ECL-07098.dat": {
+    "accessed": "2026-12-18T04:20:26Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 16:49:51 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-07098.dat"
+    },
+    "sha256": "1229f25ff751e5384fc3c464945f7c4d0cdb3c780eefa699baf98e50d6ab8941",
+    "size": 11448
+  },
+  "input/iii/OGLE-LMC-ECL-07343.dat": {
+    "accessed": "2026-12-18T04:20:26Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 16:53:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-07343.dat"
+    },
+    "sha256": "172d12868a2384f0c27e4250ef767d589c41fd5a01c6a4b4373f1aa00c0cf39f",
+    "size": 10440
+  },
+  "input/iii/OGLE-LMC-ECL-09173.dat": {
+    "accessed": "2026-12-18T04:20:25Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 17:21:05 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-09173.dat"
+    },
+    "sha256": "3fb6743f2ad3f7372a0f72fb72cf3067c2c60e44ec69ef1e5e9b5c61e1f086e2",
+    "size": 11424
+  },
+  "input/iii/OGLE-LMC-ECL-12704.dat": {
+    "accessed": "2026-12-18T04:20:25Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 18:14:15 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-12704.dat"
+    },
+    "sha256": "91464dcb625acead010fb75933e1edf9c46eb48a8d9aa06840d3aa798e740a87",
+    "size": 14520
+  },
+  "input/iii/OGLE-LMC-ECL-12848.dat": {
+    "accessed": "2026-12-18T04:20:26Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 18:16:26 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-12848.dat"
+    },
+    "sha256": "a50e9b96c28b6f59cba29469b7c72082f6bd7f753bf309dd11355a7f05e08b1b",
+    "size": 11448
+  },
+  "input/iii/OGLE-LMC-ECL-14202.dat": {
+    "accessed": "2026-12-18T04:20:28Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 18:37:01 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14202.dat"
+    },
+    "sha256": "0d75803fc2d6a18bc6adc19fac19d21648534a3c8de944119032ffce796f3b4e",
+    "size": 10776
+  },
+  "input/iii/OGLE-LMC-ECL-14413.dat": {
+    "accessed": "2026-12-18T04:20:26Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 18:40:09 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14413.dat"
+    },
+    "sha256": "5b360733c2b9f009a4ee2a81277c1e500fc82d79abbe6959bf643594215f0523",
+    "size": 12840
+  },
+  "input/iii/OGLE-LMC-ECL-14846.dat": {
+    "accessed": "2026-12-18T04:20:27Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 18:46:39 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14846.dat"
+    },
+    "sha256": "a1e003185877dca3c48d3d6e710ce47e14c38c4a7e64189cbd53f5c139f0cebd",
+    "size": 12936
+  },
+  "input/iii/OGLE-LMC-ECL-18374.dat": {
+    "accessed": "2026-12-18T04:20:28Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 19:40:24 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-18374.dat"
+    },
+    "sha256": "2846f31a8a2a072822e0815cbf4610effa2dfa5e3a6482428a8cafe4c8cf866f",
+    "size": 15024
+  },
+  "input/iii/OGLE-LMC-ECL-20092.dat": {
+    "accessed": "2026-12-18T04:20:25Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 20:06:18 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-20092.dat"
+    },
+    "sha256": "a315ef9200a94f46a1244d01229182a1916916ed81667d1d082522dfa8d5c4ea",
+    "size": 19824
+  },
+  "input/iii/OGLE-LMC-ECL-22288.dat": {
+    "accessed": "2026-12-18T04:20:25Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 20:39:12 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-22288.dat"
+    },
+    "sha256": "8581807f68ccdf439fc4288e798385fa25adfdcbf247c0367087d976ed45c1e3",
+    "size": 10488
+  },
+  "input/iii/OGLE-LMC-ECL-23767.dat": {
+    "accessed": "2026-12-18T04:20:27Z",
+    "content_type": null,
+    "last_modified": "Thu, 28 Jul 2011 21:01:23 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/phot/I/OGLE-LMC-ECL-23767.dat"
+    },
+    "sha256": "e0d95ee33e0bc65f404bb3eb5291fe97d3dfe0bbcd9a38221cb6718b4f666d92",
+    "size": 10368
+  },
+  "input/iii/OGLE-SMC-ECL-1830.dat": {
+    "accessed": "2026-12-18T04:20:24Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:37:00 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-1830.dat"
+    },
+    "sha256": "c7f121c07311efb022452f178ef30bfb932911ba224f343f1ad9122ff766af43",
+    "size": 17472
+  },
+  "input/iii/OGLE-SMC-ECL-2049.dat": {
+    "accessed": "2026-12-18T04:20:23Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:36:54 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-2049.dat"
+    },
+    "sha256": "203cb32917e8dfd898afd2cd8d58bc11ccaa29222f9b5ef562b9a2f90190a0b8",
+    "size": 18288
+  },
+  "input/iii/OGLE-SMC-ECL-2090.dat": {
+    "accessed": "2026-12-18T04:20:24Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:36:48 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-2090.dat"
+    },
+    "sha256": "90c46b4ebeac463f1c8bc500b6844a67f70a4ae53521d6ff98645f2fe9c66101",
+    "size": 17232
+  },
+  "input/iii/OGLE-SMC-ECL-5046.dat": {
+    "accessed": "2026-12-18T04:20:24Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:36:43 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-5046.dat"
+    },
+    "sha256": "424b6dd45a6ab4e0c1e8cb64ca49212e167040fcd6cd7c6cd73b38d97013d0e8",
+    "size": 11280
+  },
+  "input/iii/OGLE-SMC-ECL-5062.dat": {
+    "accessed": "2026-12-18T04:20:24Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:36:48 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-5062.dat"
+    },
+    "sha256": "e460345d092da1d20c2474dee31d062afaf3e9df80f4710a643782b8cc51f419",
+    "size": 14136
+  },
+  "input/iii/OGLE-SMC-ECL-5637.dat": {
+    "accessed": "2026-12-18T04:20:23Z",
+    "content_type": null,
+    "last_modified": "Wed, 02 Oct 2013 15:36:58 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot/I/OGLE-SMC-ECL-5637.dat"
+    },
+    "sha256": "dad4881e33ba787447122eb8b3f2c79d3a8292792bf6f1f658f609925a275293",
+    "size": 15720
+  },
+  "input/phot/I/OGLE-LMC-ECL-00778.dat": {
+    "accessed": "2026-12-18T04:15:27Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:05 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-00778.dat"
+    },
+    "sha256": "bd0035c1eba7f56b6171accee32cca8153c4554cc86ee13b9c9ddeecbda65ef3",
+    "size": 24543
+  },
+  "input/phot/I/OGLE-LMC-ECL-05935.dat": {
+    "accessed": "2026-12-18T04:15:27Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:16 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-05935.dat"
+    },
+    "sha256": "d43a1c7b914ac02e14f762261c352331d43be8da810a3ac268936c3d6031b745",
+    "size": 156087
+  },
+  "input/phot/I/OGLE-LMC-ECL-06957.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:18 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-06957.dat"
+    },
+    "sha256": "4a2c4907935bf37ef86457233eeac26085abd7bd19f6a6d70136091e9e11a5b3",
+    "size": 156546
+  },
+  "input/phot/I/OGLE-LMC-ECL-07098.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:18 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-07098.dat"
+    },
+    "sha256": "f3642fe8cbdb419c342cf45db3072c076b99f2693a8a77c52e4e82408daec08a",
+    "size": 156546
+  },
+  "input/phot/I/OGLE-LMC-ECL-07343.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:19 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-07343.dat"
+    },
+    "sha256": "d47e63deda964355ef57dcbe63d410d44205190fd3f460acba4f9d5d7d8b830f",
+    "size": 151632
+  },
+  "input/phot/I/OGLE-LMC-ECL-09173.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:24 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-09173.dat"
+    },
+    "sha256": "d1508139c36ee9e7e7634a6c67dc6138d2088ad0af4a4e11868cef15f83c37bc",
+    "size": 156276
+  },
+  "input/phot/I/OGLE-LMC-ECL-11330.dat": {
+    "accessed": "2026-12-18T04:15:25Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:29 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-11330.dat"
+    },
+    "sha256": "0aa620c6b770d30d3b4db170be44a63e5581e6c038dc8976c9fd4ce6852e09ad",
+    "size": 156330
+  },
+  "input/phot/I/OGLE-LMC-ECL-12704.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-12704.dat"
+    },
+    "sha256": "79d50625b302d00114d37ab9f73f779238600c93761701d90ae043a0c25653c1",
+    "size": 156249
+  },
+  "input/phot/I/OGLE-LMC-ECL-12848.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-12848.dat"
+    },
+    "sha256": "4e9241326d97804c87ad853046bf5638b9067d298d12d523e8e84652fb11baca",
+    "size": 156141
+  },
+  "input/phot/I/OGLE-LMC-ECL-14202.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:37 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14202.dat"
+    },
+    "sha256": "cb9e3051bdedcae4c6937a76e8b2b59a5ca5135fcec157ee68059ca31f4d5017",
+    "size": 156114
+  },
+  "input/phot/I/OGLE-LMC-ECL-14413.dat": {
+    "accessed": "2026-12-18T04:15:26Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:37 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14413.dat"
+    },
+    "sha256": "cffc1ee108988e4f34fe26508d3a86d4a19a3911d3b90b6974f2899150d09ad9",
+    "size": 155466
+  },
+  "input/phot/I/OGLE-LMC-ECL-14846.dat": {
+    "accessed": "2026-12-18T04:15:27Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:39 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-14846.dat"
+    },
+    "sha256": "ba3107aa54699dbb8ee040b31ac28a1a341ef6115f4670f9492b034bd518a629",
+    "size": 156060
+  },
+  "input/phot/I/OGLE-LMC-ECL-18374.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:46 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-18374.dat"
+    },
+    "sha256": "34ccbd87a7542a8205c3659f290aebe907a247a5e13075ad6a5c90db3b4a54c4",
+    "size": 153630
+  },
+  "input/phot/I/OGLE-LMC-ECL-20092.dat": {
+    "accessed": "2026-12-18T04:15:25Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:50 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-20092.dat"
+    },
+    "sha256": "62b0fa674465879f5ef3b73a847162ff0615912b11dc1bdd3574db49572bef90",
+    "size": 156681
+  },
+  "input/phot/I/OGLE-LMC-ECL-22288.dat": {
+    "accessed": "2026-12-18T04:15:25Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:54 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-22288.dat"
+    },
+    "sha256": "9e00c3d677c1edfe90f8ed921363c19cce84f0eb6fed3ab42d3d322ad79f4732",
+    "size": 155520
+  },
+  "input/phot/I/OGLE-LMC-ECL-23767.dat": {
+    "accessed": "2026-12-18T04:15:27Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:00:57 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/I/OGLE-LMC-ECL-23767.dat"
+    },
+    "sha256": "669edba59f8ebada7f356d75e4ec401ddbb49559a068ecdcb800795e251b2dfd",
+    "size": 29052
+  },
+  "input/phot/I/OGLE-SMC-ECL-01830.dat": {
+    "accessed": "2026-12-18T04:15:29Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:21 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-01830.dat"
+    },
+    "sha256": "d7ecac0e1c09fbdb3e9309a22808b145310a266ebb16efb847bf7c704b01bc8f",
+    "size": 66771
+  },
+  "input/phot/I/OGLE-SMC-ECL-02049.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:21 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-02049.dat"
+    },
+    "sha256": "684d632a876c7a4322d2a372c2e0ba41d4919b86dbb6fe8cb4e0e10bb4d7e32a",
+    "size": 67095
+  },
+  "input/phot/I/OGLE-SMC-ECL-02090.dat": {
+    "accessed": "2026-12-18T04:15:29Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:21 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-02090.dat"
+    },
+    "sha256": "aeafd2fe471cda29a6c5aa4e1e637a76ffb28a237103e2e911157aad3c6569e9",
+    "size": 63585
+  },
+  "input/phot/I/OGLE-SMC-ECL-05046.dat": {
+    "accessed": "2026-12-18T04:15:29Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:26 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-05046.dat"
+    },
+    "sha256": "76d1a4ebadc6578c5c348059bf5f958246b185821e3f5e54986095de34000efd",
+    "size": 62721
+  },
+  "input/phot/I/OGLE-SMC-ECL-05062.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:26 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-05062.dat"
+    },
+    "sha256": "10c0a5825c0d0a96f272380299b40652b942f1cbf5dec05dccf3a5e909202446",
+    "size": 63126
+  },
+  "input/phot/I/OGLE-SMC-ECL-05637.dat": {
+    "accessed": "2026-12-18T04:15:28Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:27 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-05637.dat"
+    },
+    "sha256": "8d9bd364d14f6ccdde58a7d9337fb5b2e919af863def6aefaf84923ed55d6d69",
+    "size": 63315
+  },
+  "input/phot/I/OGLE-SMC-ECL-09371.dat": {
+    "accessed": "2026-12-18T04:15:29Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:31 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-09371.dat"
+    },
+    "sha256": "3e540b69ff10c82d9ac0a42abeb5b499011755e9daf22000766b27a76777c394",
+    "size": 67014
+  },
+  "input/phot/I/OGLE-SMC-ECL-09439.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:31 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-09439.dat"
+    },
+    "sha256": "e467f8456f3e07c710299ce76ed85243e31dfba882d00dfcf14a58424f150bf3",
+    "size": 63801
+  },
+  "input/phot/I/OGLE-SMC-ECL-10197.dat": {
+    "accessed": "2026-12-18T04:15:29Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:32 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-10197.dat"
+    },
+    "sha256": "dbfaf9ed29e9eedc6a98efa25df313d072eeb37224350a402911c80d3bccbf2b",
+    "size": 63585
+  },
+  "input/phot/I/OGLE-SMC-ECL-10426.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:32 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/I/OGLE-SMC-ECL-10426.dat"
+    },
+    "sha256": "17eff942c4dbe24fbed2500ea134c50cb1c3458e3aa11add9f3156859dac4dd4",
+    "size": 63288
+  },
+  "input/phot/V/OGLE-LMC-ECL-00778.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:22 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-00778.dat"
+    },
+    "sha256": "311935674e08ba015b2c01e4187b6043d022afac96a7bc96b67f5e78653417c2",
+    "size": 3564
+  },
+  "input/phot/V/OGLE-LMC-ECL-05935.dat": {
+    "accessed": "2026-12-18T04:15:32Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:31 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-05935.dat"
+    },
+    "sha256": "047cf6249fc9d563602e221e6d3f61aee6a2449a2794dcd75116dd2b44b26ba2",
+    "size": 7857
+  },
+  "input/phot/V/OGLE-LMC-ECL-06957.dat": {
+    "accessed": "2026-12-18T04:15:32Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-06957.dat"
+    },
+    "sha256": "feacd4c3efc2a4fd0d274fb6f1fe253b96e2b68efc034ca5e0ca8a3a137c9dee",
+    "size": 7830
+  },
+  "input/phot/V/OGLE-LMC-ECL-07098.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-07098.dat"
+    },
+    "sha256": "f8c925e5e85d286d6b206488a4be767c5b3402a0a2e97af3c1cc81d540bef358",
+    "size": 7857
+  },
+  "input/phot/V/OGLE-LMC-ECL-07343.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:33 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-07343.dat"
+    },
+    "sha256": "6395b9cbc854ef0e666fe295593f6935bdda7d81f8fff38f0a109f4e24cf6689",
+    "size": 6588
+  },
+  "input/phot/V/OGLE-LMC-ECL-09173.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:38 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-09173.dat"
+    },
+    "sha256": "29f2cffd1fb93239b2c976cbd835caf853ba698a077694e87757aa103da4c15f",
+    "size": 7830
+  },
+  "input/phot/V/OGLE-LMC-ECL-11330.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:43 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-11330.dat"
+    },
+    "sha256": "977a65090d8490450700ccbb012274adb4bd7480ea5b4c05cfecabdd0110123d",
+    "size": 8532
+  },
+  "input/phot/V/OGLE-LMC-ECL-12704.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:46 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-12704.dat"
+    },
+    "sha256": "6f4744bafc69464d4cc39e9890c7c0a12ca1d79fbaaa1c9b2f9d22d40c8b163e",
+    "size": 8505
+  },
+  "input/phot/V/OGLE-LMC-ECL-12848.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:46 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-12848.dat"
+    },
+    "sha256": "aa76ccc5fc467b377548344f4d4432fbfe006a6a02666e23432e47e02931e751",
+    "size": 8505
+  },
+  "input/phot/V/OGLE-LMC-ECL-14202.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:49 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-14202.dat"
+    },
+    "sha256": "3eeb7a36ce40510d0f13583fa977078f835083bb6f46b7d83552666366e15cdf",
+    "size": 8532
+  },
+  "input/phot/V/OGLE-LMC-ECL-14413.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:49 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-14413.dat"
+    },
+    "sha256": "28533d0dcf8da57234b58ca04a8ef00c9d5925422cf62727559f110cc02b475d",
+    "size": 8505
+  },
+  "input/phot/V/OGLE-LMC-ECL-14846.dat": {
+    "accessed": "2026-12-18T04:15:32Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:50 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-14846.dat"
+    },
+    "sha256": "c452f37d23b74428a61edd7f2e17ec497c3ab7e45f4ca7cd2bd4da184b1b6cc7",
+    "size": 8451
+  },
+  "input/phot/V/OGLE-LMC-ECL-18374.dat": {
+    "accessed": "2026-12-18T04:15:32Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:02:57 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-18374.dat"
+    },
+    "sha256": "cb4ee560d0fbfaf1acbd19dd2565911974525384ab2a73463bd96ede186482c3",
+    "size": 8883
+  },
+  "input/phot/V/OGLE-LMC-ECL-20092.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:03:00 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-20092.dat"
+    },
+    "sha256": "99e21d1c471908ab5e19e85ca6b437a3a655ef3debcf0c371619a470a1c890e9",
+    "size": 8991
+  },
+  "input/phot/V/OGLE-LMC-ECL-22288.dat": {
+    "accessed": "2026-12-18T04:15:30Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:03:04 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-22288.dat"
+    },
+    "sha256": "71a7ce363f1767a9b5d9a7ff2e8bc2f2dd52cfe5560a6022857d744ce2497cca",
+    "size": 8856
+  },
+  "input/phot/V/OGLE-LMC-ECL-23767.dat": {
+    "accessed": "2026-12-18T04:15:31Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:03:07 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/phot/V/OGLE-LMC-ECL-23767.dat"
+    },
+    "sha256": "0ecd795428ff1c28f43ebfab0b615cc8be0ece803f69f2e52dfd419cc31a5e5e",
+    "size": 9882
+  },
+  "input/phot/V/OGLE-SMC-ECL-01830.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:43 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-01830.dat"
+    },
+    "sha256": "ec0c5083abfef2c6ae641d678079bdcaa00e3fa19ce158d9f9800199f9862ee6",
+    "size": 2403
+  },
+  "input/phot/V/OGLE-SMC-ECL-02049.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:44 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-02049.dat"
+    },
+    "sha256": "6fa2879b04fb5130f9b7e9fb1854fcdd1c3c22be5ab0bd40485805ded8b6aeee",
+    "size": 2511
+  },
+  "input/phot/V/OGLE-SMC-ECL-02090.dat": {
+    "accessed": "2026-12-18T04:15:34Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:44 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-02090.dat"
+    },
+    "sha256": "f6aaf8eb8e1abdd1898f9f1129d3215db5304869c101b6b310d5838b5324a10f",
+    "size": 2160
+  },
+  "input/phot/V/OGLE-SMC-ECL-05046.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:46 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-05046.dat"
+    },
+    "sha256": "4b38a2698627d9acc1f1ec6da64752187e871fee3a23224510551b64ee100574",
+    "size": 2079
+  },
+  "input/phot/V/OGLE-SMC-ECL-05062.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:46 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-05062.dat"
+    },
+    "sha256": "be6aff5034a0dca298e43b69ef72f33482916ce266fbe69cd6fc0f19456ccf77",
+    "size": 2106
+  },
+  "input/phot/V/OGLE-SMC-ECL-05637.dat": {
+    "accessed": "2026-12-18T04:15:33Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:47 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-05637.dat"
+    },
+    "sha256": "71c600a2c702994f2e0ebabab4806b9e119944d53e827f3248928a7ffafa5591",
+    "size": 2025
+  },
+  "input/phot/V/OGLE-SMC-ECL-09371.dat": {
+    "accessed": "2026-12-18T04:15:34Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:49 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-09371.dat"
+    },
+    "sha256": "c11b8459f50e31e1f22cb39f7fefc49767f47c77f1cf9c42ca5cce1caa9376b4",
+    "size": 2511
+  },
+  "input/phot/V/OGLE-SMC-ECL-09439.dat": {
+    "accessed": "2026-12-18T04:15:34Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:49 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-09439.dat"
+    },
+    "sha256": "50b2418f82cee0404dc0b7f21d82d0dbd90709f40a498afa8acc95632687a25f",
+    "size": 2160
+  },
+  "input/phot/V/OGLE-SMC-ECL-10197.dat": {
+    "accessed": "2026-12-18T04:15:34Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:50 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-10197.dat"
+    },
+    "sha256": "f1372642f148dc70a638411414d6e7d81abca6fa35765e8bc2221fcc0e4c173f",
+    "size": 2025
+  },
+  "input/phot/V/OGLE-SMC-ECL-10426.dat": {
+    "accessed": "2026-12-18T04:15:34Z",
+    "content_type": null,
+    "last_modified": "Wed, 19 Mar 2025 22:28:50 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot/V/OGLE-SMC-ECL-10426.dat"
+    },
+    "sha256": "246eae86d78f25abebfbf615c43997e40337ce6bfd71e153a30041fbf087d8c6",
+    "size": 2025
+  },
+  "prior/OGLE-LMC-ECL-09173_bib.csv": {
+    "accessed": "2026-12-18T04:23:58Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,r.bibcode,r.title from basic as b JOIN has_ref as h ON h.oidref=b.oid JOIN ref as r ON r.oidbib=h.oidbibref WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',77.61297751,-68.73268067,0.00222222))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "9095e1bcf29d19c5e13ebd69fcfbdc81f30f85a055bd61ecff72966d649899d6",
+    "size": 1284
+  },
+  "prior/OGLE-LMC-ECL-09173_cone.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "cea3c2abda91d59f9780e4be548f741ac15b3d9adaaddb56769dd536f52a40ef",
+    "size": 661
+  },
+  "prior/OGLE-LMC-ECL-09173_header.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "ccee18d69caab871fe7b83d8aa4612dfe98f30210b38118db327fe8592cbf518",
+    "size": 8061
+  },
+  "prior/OGLE-SMC-ECL-02049_bib.csv": {
+    "accessed": "2026-12-18T04:23:58Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,r.bibcode,r.title from basic as b JOIN has_ref as h ON h.oidref=b.oid JOIN ref as r ON r.oidbib=h.oidbibref WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.77977612,-72.72464591,0.00222222))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "a72e2db9d1b7f1880b18a723802688c2589a38a5043b7543ed8a63dcf5a304c0",
+    "size": 1244
+  },
+  "prior/OGLE-SMC-ECL-02049_cone.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "38d90d9d61f9a02db4a398fdcc2ee1b3fa54e1cf0259d5a9c954638ff62e7e7b",
+    "size": 997
+  },
+  "prior/OGLE-SMC-ECL-02049_header.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "4e320ef4b27db8ece6c715b97b0232263dfc1aa35c9be68a1bb0b5f7d9703a97",
+    "size": 8264
+  },
+  "prior/OGLE-SMC-ECL-05637_bib.csv": {
+    "accessed": "2026-12-18T04:23:59Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,r.bibcode,r.title from basic as b JOIN has_ref as h ON h.oidref=b.oid JOIN ref as r ON r.oidbib=h.oidbibref WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',17.88065000,-72.41952593,0.00222222))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "526c73ab5b3e499ec4a5b92e5d10b5da733d725680376addb170db07c76bd731",
+    "size": 929
+  },
+  "prior/OGLE-SMC-ECL-05637_cone.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "14d7a4b93a51a9d4c3d802920f9df8f787809f25ac9fc53b08c216265a15fd3f",
+    "size": 337
+  },
+  "prior/OGLE-SMC-ECL-05637_header.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "0fa39291ef469d6a015ead77bc7fbdee5ac37a5083b0422ae4e9cbfda155c1c6",
+    "size": 8267
+  },
+  "prior/ap.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "be8b82098ce4aabc233dc98a489b6d5e73c4a83a57db76bba0efa3561585031e",
+    "size": 970
+  },
+  "prior/ap0.csv": {
+    "accessed": "2026-12-18T04:19:26Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',78.971708333,-69.432750000,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',83.943666667,-69.865222222,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',85.214000000,-70.021083333,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',79.824250000,-68.918444444,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',77.613000000,-68.732666667,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',79.920791667,-69.521388889,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',76.424958333,-68.792444444,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',80.837291667,-69.849472222,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',76.543375000,-69.973527778,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',86.313416667,-68.431111111,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',71.654708333,-68.832861111,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',81.114458333,-69.657750000,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',75.770708333,-69.232833333,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',76.344000000,-68.866722222,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',82.958666667,-69.381833333,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',80.720333333,-69.077916667,0.000833333))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "766476883853551b70543aa5f5d988bd061ca19b1c66477bcbf2100b237bbf8b",
+    "size": 12375
+  },
+  "prior/ap16.csv": {
+    "accessed": "2026-12-18T04:19:27Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT source_id,ra,dec,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,pmra,pmdec,radial_velocity,radial_velocity_error,rv_nb_transits,phot_variable_best_class as var,phot_g_mean_flux_over_error as sn,phot_g_n_obs as obs,ipd_frac_multi_peak as mp FROM gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',12.779750000,-72.724638889,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',17.880708333,-72.419527778,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',16.412500000,-72.577222222,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',12.563041667,-72.868916667,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',16.378083333,-73.189694444,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',12.814500000,-73.520055556,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',12.548333333,-73.084666667,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',16.280541667,-72.352138889,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',12.795500000,-73.299305556,0.000833333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',17.851500000,-71.803138889,0.000833333))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "68d6eacaef2f4aff36f7447f9040c6d30e88f68128d62e22a4d0f04c7839e899",
+    "size": 5178
+  },
+  "prior/ap2.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "9ec9017fe2c702c84af9e20fb1a56ff041a0534df8f44b9d3e10982cebf20016",
+    "size": 1093
+  },
+  "prior/ap3.json": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "f874c737ff3161f01952d61acce1392d792239175ca0c23fd88c76a8461188c0",
+    "size": 927
+  },
+  "prior/ap_bound.md": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "7e11d6460fa75de2960f44d7bc24f82e3639f964e14c0fc1a95b2980fac98cc5",
+    "size": 1798
+  },
+  "prior/ap_holdout.md": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "4c697b18785e99b1151fd64d9f6597adfeac0d5be312af8d8c699d14a055071e",
+    "size": 1681
+  },
+  "prior/ap_plan.md": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "ef9e4f9daf2d9f077e75ca0c1628571b916fa234f62ea95e1c2740867caab9a1",
+    "size": 2263
+  },
+  "prior/ap_sim.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "ca4589f71f123b68035d5e3ffab7d1b8d2cd8f51a0b563d1134e659991c98613",
+    "size": 5843
+  },
+  "prior/hvcat.tsv": {
+    "accessed": "2026-12-18T04:25:13Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "17.8806500 -72.4195259",
+        "-c.rs": 2.5,
+        "-out.all": 1,
+        "-out.max": 25,
+        "-source": "J/A+A/562/A125,J/MNRAS/353/601,J/MNRAS/386/826,J/AJ/140/416,J/ApJS/255/1,J/A+A/690/A148,II/246/out,II/328/allwise"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "d0839c4e4b6a90c105c15336c41d7a278646462e0546d921f238c3161307eeb0",
+    "size": 45089
+  },
+  "prior/lmc3_ident.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:18:57Z",
+      "content_type": null,
+      "last_modified": "Thu, 28 Jul 2011 23:07:45 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/lmc/ecl/ident.dat"
+      },
+      "sha256": "397a1aabd2fd94ec0a3f626bcb135c0622ead3761301a5fb9947724ebdebcd66",
+      "size": 2769736
+    },
+    "rule": "21 reidentified identifiers, only rows in this Cloud"
+  },
+  "prior/lmc_ecl.dat.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:14:06Z",
+      "content_type": null,
+      "last_modified": "Wed, 19 Mar 2025 21:58:27 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/ecl.dat"
+      },
+      "sha256": "2ee792b1d280d7b6d2e348849f929141495f0509347bb92cefda19b66ec4f5e6",
+      "size": 4230728
+    },
+    "rule": "26 selected exact identifiers, only rows in this Cloud"
+  },
+  "prior/lmc_ident.dat.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:14:06Z",
+      "content_type": null,
+      "last_modified": "Wed, 19 Mar 2025 21:58:28 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/ident.dat"
+      },
+      "sha256": "128a21f9875337ccb0fd1d0522736dd04390ae641f42a982bca78d7ee3871269",
+      "size": 6297565
+    },
+    "rule": "26 selected exact identifiers, only rows in this Cloud"
+  },
+  "prior/nss_two_body_orbit0.csv": {
+    "accessed": "2026-12-18T04:19:40Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (4655177376958523776,4655241178700504832,4655450395156545152,4657205426216859264,4657268923032695296,4657970789427536640,4657973538208935936,4658038856044048512,4658116577795593344,4658168942009111680,4658187083958115328,4658269856596420352,4658287139488812032,4659262990389767296,4661255649102317184,4661256301937215744,4685875088787457664,4685928037150988672,4685946591419262848,4687199862848030336,4687434436783335168,4687452269504145024,4687488141080096384,4687538508173064576,4688960868208513408,4688965777314555264)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "0fac800ee133b8b94fc319bf83611e899408fd1192f8bbea6d3b5a42d730a9e9",
+    "size": 10954
+  },
+  "prior/sim.csv": {
+    "accessed": "2026-12-18T04:19:25Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,b.ra,b.dec,b.otype,b.nbref,i.ids from basic as b JOIN ids as i ON i.oidref=b.oid WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',78.97170833,-69.43275000,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',83.94366667,-69.86522222,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',85.21400000,-70.02108333,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',79.82425000,-68.91844444,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',77.61300000,-68.73266667,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',79.92079167,-69.52138889,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',76.42495833,-68.79244444,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',80.83729167,-69.84947222,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',76.54337500,-69.97352778,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',86.31341667,-68.43111111,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',71.65470833,-68.83286111,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',81.11445833,-69.65775000,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',75.77070833,-69.23283333,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',76.34400000,-68.86672222,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',82.95866667,-69.38183333,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',80.72033333,-69.07791667,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.77975000,-72.72463889,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',17.88070833,-72.41952778,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',16.41250000,-72.57722222,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.56304167,-72.86891667,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',16.37808333,-73.18969444,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.81450000,-73.52005556,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.54833333,-73.08466667,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',16.28054167,-72.35213889,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',12.79550000,-73.29930556,0.00050000)) OR 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',17.85150000,-71.80313889,0.00050000))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "9d097678b03928241f7edb1f078691c31a69331ff267a277d46cd6316c28e1c0",
+    "size": 6061
+  },
+  "prior/smc3_ident.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:18:57Z",
+      "content_type": null,
+      "last_modified": "Wed, 16 Oct 2013 22:01:43 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/ident.dat"
+      },
+      "sha256": "12793e53b7b4c470a819c8e8bd0cc612aa7ac302bf15f03552fd5965e3b5bb99",
+      "size": 620132
+    },
+    "rule": "21 reidentified identifiers, only rows in this Cloud"
+  },
+  "prior/smc_ecl.dat.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:14:07Z",
+      "content_type": null,
+      "last_modified": "Wed, 19 Mar 2025 22:26:52 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/ecl.dat"
+      },
+      "sha256": "df02fb6ac66e3377e326f1c1b54e7b20230e15952540c3e7ad16f46f42073185",
+      "size": 799126
+    },
+    "rule": "26 selected exact identifiers, only rows in this Cloud"
+  },
+  "prior/smc_ident.dat.txt": {
+    "parent": {
+      "accessed": "2026-12-18T04:14:07Z",
+      "content_type": null,
+      "last_modified": "Wed, 19 Mar 2025 22:26:52 GMT",
+      "request": {
+        "get": null,
+        "headers": null,
+        "post": null,
+        "url": "https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/ident.dat"
+      },
+      "sha256": "7c88ad30c9e1c5fcc757098d7e5af54464a18e33c07af806fd621fbfe4fc8c9c",
+      "size": 1211080
+    },
+    "rule": "26 selected exact identifiers, only rows in this Cloud"
+  },
+  "prior/spurious_signal0.csv": {
+    "accessed": "2026-12-18T04:19:42Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.spurious_signal WHERE source_id IN (4655177376958523776,4655241178700504832,4655450395156545152,4657205426216859264,4657268923032695296,4657970789427536640,4657973538208935936,4658038856044048512,4658116577795593344,4658168942009111680,4658187083958115328,4658269856596420352,4658287139488812032,4659262990389767296,4661255649102317184,4661256301937215744,4685875088787457664,4685928037150988672,4685946591419262848,4687199862848030336,4687434436783335168,4687452269504145024,4687488141080096384,4687538508173064576,4688960868208513408,4688965777314555264)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "a87cee22ebca0a50f89c34ccc87ed88099575a07ccb95b561fbc66e6c5bdbad6",
+    "size": 10053
+  },
+  "prior/t_ap.csv": {
+    "origin": "ASAS-SN V3 public export or local selection as described in README.md",
+    "sha256": "26d5df3a0f5c6087c8326e6ccc0e5485be4d258546a0b23466aa1f54be35375f",
+    "size": 25552
+  },
+  "prior/vari_eclipsing_binary0.csv": {
+    "accessed": "2026-12-18T04:19:37Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.vari_eclipsing_binary WHERE source_id IN (4655177376958523776,4655241178700504832,4655450395156545152,4657205426216859264,4657268923032695296,4657970789427536640,4657973538208935936,4658038856044048512,4658116577795593344,4658168942009111680,4658187083958115328,4658269856596420352,4658287139488812032,4659262990389767296,4661255649102317184,4661256301937215744,4685875088787457664,4685928037150988672,4685946591419262848,4687199862848030336,4687434436783335168,4687452269504145024,4687488141080096384,4687538508173064576,4688960868208513408,4688965777314555264)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "2cbf42868f7ad5834e9718c04985f915fc3e4e68b9e9d76843547085a3a41b71",
+    "size": 5819
+  },
+  "prior/vari_gvd_classifier_feature0.csv": {
+    "accessed": "2026-12-18T04:20:00Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT * FROM gaiadr4.vari_gvd_classifier_feature WHERE source_id IN (4655177376958523776,4655241178700504832,4655450395156545152,4657205426216859264,4657268923032695296,4657970789427536640,4657973538208935936,4658038856044048512,4658116577795593344,4658168942009111680,4658187083958115328,4658269856596420352,4658287139488812032,4659262990389767296,4661255649102317184,4661256301937215744,4685875088787457664,4685928037150988672,4685946591419262848,4687199862848030336,4687434436783335168,4687452269504145024,4687488141080096384,4687538508173064576,4688960868208513408,4688965777314555264)",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "5ba396c9212dbb8fc09038594f7a87791f8e0cafa839aa34066769ee57e091bc",
+    "size": 7201
+  },
+  "prior/zenodo_broad.json": {
+    "accessed": "2026-12-18T04:27:57Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "(\"double periodic variable\" OR \"double-periodic variables\" OR \"DPVs\") AND (eclipse OR eclipsing OR \"long cycle\")",
+        "size": 25
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "2a1bd075fbcb1370f75daaf585cd26d7c969b582736245214b8370f89b9a6505",
+    "size": 554
+  }
+}

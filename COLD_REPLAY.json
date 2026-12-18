@@ -1,0 +1,76 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 10.703,
+      "inputs_sha256": "f068a863d8cfcf489a6a2c7b501e6eef202bc3c908271bd127d5119a5f47e30c",
+      "output_sha256": {
+        "replay/asas.csv": "95c1a563e1b1e5a448c48be7e813d0168310f841abd0b4dbcf7f8cae16dcc86b",
+        "replay/boundary.csv": "f6d8b442525bd40623c15e0499a4da0ca0250c5958e73822073a354edaae008b",
+        "replay/comparison.png": "3e0e717ae05cb9892eaffe357626ae7397f294ec2f37d6f19cff1c4336e5cd30",
+        "replay/control.json": "0b29e47992e896bc49235f8e81d6803eea48ae10ed4c792eb568d27e30324787",
+        "replay/eclipses.png": "a84faa00844e943f5c34d93cd9fd7be0c6a327686383fed850ee817c0b7790d4",
+        "replay/gaia.csv": "5877d5024ae8223a83d9966410172d6f38137e58046ea9e94f096bea980ef1c5",
+        "replay/nearby.csv": "0f9f0d6d39f7c9ee0c0b2704a33a71c0204dd943ec8b5e026f2fafba3923de56",
+        "replay/paired.csv": "ed07da4912b804b362ada75ea70386d915a802b8bfb5e00238fcd53c6fd2e4b8",
+        "replay/profile.csv": "b80f1933032a4e54dada7acea52434f101434313f1a68e40190079afde06d85d",
+        "replay/ratios.csv": "e82ca44019eda6d2b257a780ed68cd13bd93b3d9864e7e30b46be9b3bcc6d708",
+        "replay/replication.json": "dd327971ebeba3895bdf224094ff1a7ec6fc0bb63da5e7339a8a1686c3bd8a89",
+        "replay/selection.csv": "e4db5b254bd2e5d1ad3b9ecedd7a64fd0d640a1449a8804a32d0d9bc2cbb964d",
+        "replay/tensor.csv": "9bdbd00f380c68fb997b9dd12754f171486567cf72bb56fe38ad654c54c2594b",
+        "replay/tess.csv": "b5baea3e1a11813261864f89d0e56b82a046c226a949b0f9495b1d7c789241a3",
+        "replay/v_sensitivity.csv": "e87df05660511e9e13ac99fa86609437edfaa75a4b4bc4f6de1983a82fe4fe69",
+        "replay/vectors.csv": "9cf942d5ae5753ca40e54179d41304c876f9dd507bef1ebc92bb9567fc0d5ed5"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "HV 2153 | 26 OGLE IV, 21 OGLE III | ratio IV 0.7100, III 0.6866 | 0/999 null | injection 0.4037",
+      "tag": "a",
+      "utc": "2026-12-18T04:31:49Z",
+      "verifier_sha256": "7dfa048cebf42fa42d8a8b0ed93d402aa827410ed0429808c8e159c4cf0df3f8"
+    },
+    {
+      "elapsed": 11.141,
+      "inputs_sha256": "f068a863d8cfcf489a6a2c7b501e6eef202bc3c908271bd127d5119a5f47e30c",
+      "output_sha256": {
+        "replay/asas.csv": "95c1a563e1b1e5a448c48be7e813d0168310f841abd0b4dbcf7f8cae16dcc86b",
+        "replay/boundary.csv": "f6d8b442525bd40623c15e0499a4da0ca0250c5958e73822073a354edaae008b",
+        "replay/comparison.png": "3e0e717ae05cb9892eaffe357626ae7397f294ec2f37d6f19cff1c4336e5cd30",
+        "replay/control.json": "0b29e47992e896bc49235f8e81d6803eea48ae10ed4c792eb568d27e30324787",
+        "replay/eclipses.png": "a84faa00844e943f5c34d93cd9fd7be0c6a327686383fed850ee817c0b7790d4",
+        "replay/gaia.csv": "5877d5024ae8223a83d9966410172d6f38137e58046ea9e94f096bea980ef1c5",
+        "replay/nearby.csv": "0f9f0d6d39f7c9ee0c0b2704a33a71c0204dd943ec8b5e026f2fafba3923de56",
+        "replay/paired.csv": "ed07da4912b804b362ada75ea70386d915a802b8bfb5e00238fcd53c6fd2e4b8",
+        "replay/profile.csv": "b80f1933032a4e54dada7acea52434f101434313f1a68e40190079afde06d85d",
+        "replay/ratios.csv": "e82ca44019eda6d2b257a780ed68cd13bd93b3d9864e7e30b46be9b3bcc6d708",
+        "replay/replication.json": "dd327971ebeba3895bdf224094ff1a7ec6fc0bb63da5e7339a8a1686c3bd8a89",
+        "replay/selection.csv": "e4db5b254bd2e5d1ad3b9ecedd7a64fd0d640a1449a8804a32d0d9bc2cbb964d",
+        "replay/tensor.csv": "9bdbd00f380c68fb997b9dd12754f171486567cf72bb56fe38ad654c54c2594b",
+        "replay/tess.csv": "b5baea3e1a11813261864f89d0e56b82a046c226a949b0f9495b1d7c789241a3",
+        "replay/v_sensitivity.csv": "e87df05660511e9e13ac99fa86609437edfaa75a4b4bc4f6de1983a82fe4fe69",
+        "replay/vectors.csv": "9cf942d5ae5753ca40e54179d41304c876f9dd507bef1ebc92bb9567fc0d5ed5"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "HV 2153 | 26 OGLE IV, 21 OGLE III | ratio IV 0.7100, III 0.6866 | 0/999 null | injection 0.4037",
+      "tag": "b",
+      "utc": "2026-12-18T04:32:00Z",
+      "verifier_sha256": "7dfa048cebf42fa42d8a8b0ed93d402aa827410ed0429808c8e159c4cf0df3f8"
+    }
+  ],
+  "start": "2026-12-18T04:31:38Z"
+}
